@@ -1,10 +1,26 @@
-# 🎃 The Haunted Pomodoro
+# 🧙‍♀️ The Haunted Pomodoro
 
-A spooky desktop Pomodoro productivity timer built in **Python** and packaged as a standalone **Windows `.exe`** for **Kiroween** (**Costume Contest**).
+> *Focus… or she will make you her next victim.*
 
-Seal a task ritual, stay focused while the carved pumpkin glows warmly, and risk cursing your session if you give up early—with every completed or cursed run logged in a persistent **Grimoire** (`grimoire.json`).
+**The Haunted Pomodoro** is a spooky desktop Pomodoro timer built in **Python** and packaged as a standalone **Windows `.exe`**, created for **Kiroween** (**Costume Contest**).
+
+A charming witch keeps you company while you work. But the longer the session runs, the more she changes: her smile fades, her voice turns threatening, and she finally reveals her true form as a demon. Every completed or cursed session is recorded in a persistent **Grimoire** (`grimoire.json`).
 
 ---
+
+## 📸 Preview
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9a730fd6-1e88-4050-a55b-afbf7eb69765" width="260" alt="Start of the session: The Charming Witch">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/user-attachments/assets/0210c858-ebae-4c9a-abb1-7e13768e087a" width="260" alt="End of the session: The Demonic Witch">
+</p>
+
+<p align="center">
+  <b>Start: The Charming Witch greets you with a smile.</b>
+  &nbsp;&nbsp;➜&nbsp;&nbsp;
+  <b>End: Her dark and terrifying side takes over.</b>
+</p>
 
 ## ✨ Features
 
@@ -34,3 +50,11 @@ If you want to run or modify the Python source code directly:
 ```bash
 pip install customtkinter
 python haunted_pumpkin.py
+```
+
+---
+
+## 👥 Team
+
+* Safae Elouarit
+* Khadija Dhikli
